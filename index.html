@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inova7 – Transformando ideias em soluções</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Inova<span>7</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="hero-content container">
+      <h1>Transformando ideias em <span>soluções inovadoras</span></h1>
+      <p>A Inova7 é especializada em tecnologia, consultoria e desenvolvimento de produtos digitais para empresas que querem crescer.</p>
+      <a href="#contato" class="btn">Fale conosco</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="sobre">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>Quem somos</h2>
+        <p>Somos uma empresa de inovação focada em criar soluções tecnológicas que impulsionam o crescimento do seu negócio. Unimos criatividade, agilidade e expertise técnica para entregar resultados reais.</p>
+        <p>Nosso time é formado por profissionais apaixonados por tecnologia, com vasta experiência em desenvolvimento de software, design de produtos e estratégia digital.</p>
+      </div>
+      <div class="about-cards">
+        <div class="card">
+          <div class="card-icon">🚀</div>
+          <h3>Inovação</h3>
+          <p>Buscamos sempre as melhores e mais modernas soluções para os desafios dos nossos clientes.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Parceria</h3>
+          <p>Trabalhamos lado a lado com nossos clientes, entendendo cada detalhe do negócio.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Resultados</h3>
+          <p>Comprometidos com a entrega de resultados mensuráveis e impacto real no seu negócio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services section" id="servicos">
+    <div class="container">
+      <h2 class="section-title">Nossos Serviços</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <div class="service-icon">💻</div>
+          <h3>Desenvolvimento de Software</h3>
+          <p>Criamos aplicações web e mobile sob medida, utilizando as tecnologias mais modernas do mercado.</p>
+        </div>
+        <div class="service-item">
+          <div class="service-icon">📊</div>
+          <h3>Consultoria em TI</h3>
+          <p>Ajudamos sua empresa a tomar as melhores decisões tecnológicas para maximizar eficiência e reduzir custos.</p>
+        </div>
+        <div class="service-item">
+          <div class="service-icon">🎨</div>
+          <h3>Design de Produto</h3>
+          <p>Design centrado no usuário para criar experiências intuitivas e visualmente impactantes.</p>
+        </div>
+        <div class="service-item">
+          <div class="service-icon">☁️</div>
+          <h3>Soluções em Nuvem</h3>
+          <p>Migrações, arquitetura e gerenciamento de infraestrutura em cloud com segurança e escalabilidade.</p>
+        </div>
+        <div class="service-item">
+          <div class="service-icon">🔒</div>
+          <h3>Segurança Digital</h3>
+          <p>Protegemos os dados e sistemas da sua empresa com as melhores práticas de segurança da informação.</p>
+        </div>
+        <div class="service-item">
+          <div class="service-icon">📈</div>
+          <h3>Automação de Processos</h3>
+          <p>Automatizamos tarefas repetitivas para liberar o potencial da sua equipe e aumentar a produtividade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contato">
+    <div class="container contact-inner">
+      <h2 class="section-title">Entre em Contato</h2>
+      <p class="contact-subtitle">Tem um projeto em mente? Adoraríamos ouvir sobre ele. Preencha o formulário ou envie um e-mail diretamente.</p>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Assunto</label>
+          <input type="text" id="subject" name="subject" placeholder="Como podemos ajudar?" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="5" placeholder="Descreva seu projeto ou dúvida..." required></textarea>
+        </div>
+        <button type="submit" class="btn">Enviar mensagem</button>
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">Inova<span>7</span></span>
+      <p>&copy; <span id="year"></span> Inova7. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
