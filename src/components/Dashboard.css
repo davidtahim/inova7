@@ -1,0 +1,146 @@
+.dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.dashboard-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a237e;
+  margin: 0 0 0.25rem;
+}
+
+.dashboard-subtitle {
+  color: #555;
+  margin: 0 0 2rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  border-left: 4px solid transparent;
+}
+
+.stat-total  { border-color: #1a237e; }
+.stat-done   { border-color: #2e7d32; }
+.stat-ongoing { border-color: #f57c00; }
+.stat-planned { border-color: #0288d1; }
+.stat-participants { border-color: #6a1b9a; }
+
+.stat-icon {
+  font-size: 1.75rem;
+}
+
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+
+.recent-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.recent-header h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a237e;
+  margin: 0;
+}
+
+.ver-todas {
+  font-size: 0.875rem;
+  color: #e53935;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.ver-todas:hover {
+  text-decoration: underline;
+}
+
+.empty-msg {
+  color: #888;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.recent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+
+.recent-item:hover {
+  background: #f5f5f5;
+}
+
+.recent-tipo-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.recent-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent-titulo {
+  display: block;
+  font-weight: 600;
+  color: #1a237e;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recent-titulo:hover {
+  text-decoration: underline;
+}
+
+.recent-meta {
+  font-size: 0.8rem;
+  color: #777;
+}
