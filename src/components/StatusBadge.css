@@ -1,0 +1,14 @@
+.status-badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-done      { background: #e8f5e9; color: #2e7d32; }
+.badge-ongoing   { background: #fff3e0; color: #e65100; }
+.badge-planned   { background: #e3f2fd; color: #0277bd; }
+.badge-cancelled { background: #fce4ec; color: #c62828; }
+.badge-default   { background: #eeeeee; color: #424242; }
